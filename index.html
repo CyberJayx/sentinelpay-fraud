@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SentinelPay — Payment Fraud Detection | Aegis Finance Suite</title>
+<meta name="description" content="Explainable payment fraud scoring demo by Cyberjay: eight signals, analyst queue, threshold tuning on a labelled synthetic sample.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#queue-heading">Skip to analyst queue</a>
+
+<header class="topbar">
+  <div>
+    <p class="eyebrow">Aegis Finance Suite · by Cyberjay</p>
+    <h1>SentinelPay</h1>
+    <p class="subtitle">Explainable payment fraud detection — every point of every score can be accounted for.</p>
+  </div>
+  <p class="badge">Synthetic demo data only<br>No production claims</p>
+</header>
+
+<main>
+  <section class="panel controls" aria-labelledby="controls-heading">
+    <h2 id="controls-heading">Dataset &amp; alert threshold</h2>
+    <p id="dataset-status" class="status" role="status" aria-live="polite"></p>
+    <div class="controls-row">
+      <div class="field grow">
+        <label for="threshold">Alert threshold: <output id="threshold-value" for="threshold">30</output></label>
+        <input type="range" id="threshold" min="0" max="100" step="1" value="30"
+               aria-describedby="threshold-help">
+        <p id="threshold-help" class="help">
+          Transactions scoring at or above the threshold enter the alert queue.
+          Metrics below are computed live on the labelled synthetic sample (or your
+          labelled import) — they describe that set only.
+        </p>
+      </div>
+      <div class="field">
+        <label for="import-file">Import transactions (CSV or JSON)</label>
+        <input type="file" id="import-file" accept=".csv,.json,application/json,text/csv">
+        <button type="button" id="reload-sample">Reload synthetic sample</button>
+      </div>
+    </div>
+
+    <div class="kpis" id="kpis" aria-live="polite"></div>
+
+    <figure class="chart-wrap">
+      <figcaption>
+        Threshold sweep on the labelled set: catch rate (share of labelled fraud
+        alerted), false-positive rate (share of labelled legitimate alerted), and
+        alert volume (share of all labelled transactions alerted).
+      </figcaption>
+      <div id="threshold-chart"></div>
+      <ul class="legend">
+        <li><span class="swatch catch"></span>Catch rate</li>
+        <li><span class="swatch fpr"></span>False-positive rate</li>
+        <li><span class="swatch volume"></span>Alert volume</li>
+        <li><span class="swatch marker"></span>Current threshold</li>
+      </ul>
+    </figure>
+  </section>
+
+  <div class="workgrid">
+    <section class="panel" aria-labelledby="queue-heading">
+      <h2 id="queue-heading">Analyst queue <span class="muted">(sorted by score)</span></h2>
+      <div class="filters">
+        <div class="field">
+          <label for="search">Search id, customer, scenario</label>
+          <input type="search" id="search" placeholder="e.g. F01 or mule">
+        </div>
+        <div class="field">
+          <label for="band-filter">Risk band</label>
+          <select id="band-filter">
+            <option value="all">All bands</option>
+            <option value="critical">Critical (50+)</option>
+            <option value="high">High (30–49)</option>
+            <option value="medium">Medium (15–29)</option>
+            <option value="low">Low (0–14)</option>
+          </select>
+        </div>
+        <label class="checkbox">
+          <input type="checkbox" id="alerts-only"> Alerts only
+        </label>
+      </div>
+      <p id="queue-count" class="status" aria-live="polite"></p>
+      <div class="table-wrap">
+        <table id="queue-table">
+          <caption class="visually-hidden">Transactions sorted by fraud score, highest first. Activate a transaction id to inspect its score breakdown.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Score</th>
+              <th scope="col">Transaction</th>
+              <th scope="col">Amount</th>
+              <th scope="col">Band</th>
+              <th scope="col">Label</th>
+              <th scope="col">Alert?</th>
+            </tr>
+          </thead>
+          <tbody id="queue-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="detail-heading">
+      <h2 id="detail-heading">Case drill-down</h2>
+      <div id="detail"></div>
+    </section>
+  </div>
+
+  <section class="panel" aria-labelledby="rules-heading">
+    <h2 id="rules-heading">Rules catalogue — signals mapped to fraud typologies</h2>
+    <p class="help">
+      Eight signals, maxima summing to 100, so contributions always sum exactly to
+      the total. Correlated signals (for example card-testing declines also raising
+      velocity) are a known limitation of additive scoring — see the README.
+    </p>
+    <div class="table-wrap">
+      <table id="rules-table">
+        <caption class="visually-hidden">Scoring rules, the fraud typology each targets, its maximum points, and how it works.</caption>
+        <thead>
+          <tr>
+            <th scope="col">Signal</th>
+            <th scope="col">Fraud typology</th>
+            <th scope="col">Max points</th>
+            <th scope="col">How it works</th>
+          </tr>
+        </thead>
+        <tbody id="rules-body"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>
+    SentinelPay is a defensive portfolio demo by Cyberjay, part of the Aegis Finance
+    Suite. All sample data is synthetic and labelled as such; sample metrics are not
+    production performance. Recommendations are illustrative — a real deployment
+    needs validated thresholds, case management, and human review before any
+    payment is blocked.
+  </p>
+</footer>
+
+<noscript><p class="noscript">SentinelPay scoring runs locally in your browser and needs JavaScript enabled.</p></noscript>
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>

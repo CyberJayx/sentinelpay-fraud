@@ -1,0 +1,11 @@
+{
+  "name": "sentinelpay-fraud",
+  "version": "0.1.0",
+  "description": "Explainable payment-fraud scoring: eight signals, every point accounted for, threshold trade-off analysis on labelled synthetic data.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Cyberjay",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test tests/*.test.mjs" }
+}
