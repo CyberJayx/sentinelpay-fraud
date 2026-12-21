@@ -1,0 +1,13 @@
+id,customerId,timestamp,amount,currency,channel,status,city,lat,lon,beneficiaryId,beneficiaryIsNew,deviceIsNew,ipVpn,ipTor,ipProxy,ipDatacenter,priorSmallDeclines,events,distinctInboundSenders24h,inboundCount24h,inboundAmount24h,minutesSinceLastInbound,label,scenario
+IMP-01,CUST-IMP-A,2026-11-20T10:00:00Z,55,USD,online,approved,Lagos,6.5244,3.3792,BEN-EXISTING,false,false,false,false,false,false,,,,,,,legit,Flat import example: baseline history row
+IMP-02,CUST-IMP-A,2026-11-24T10:00:00Z,70,USD,online,approved,Lagos,6.5244,3.3792,BEN-EXISTING,false,false,false,false,false,false,,,,,,,legit,Flat import example: baseline history row
+IMP-03,CUST-IMP-A,2026-11-28T10:00:00Z,48,USD,online,approved,Lagos,6.5244,3.3792,BEN-EXISTING,false,false,false,false,false,false,,,,,,,legit,Flat import example: baseline history row
+IMP-04,CUST-IMP-A,2026-12-02T10:00:00Z,82,USD,online,approved,Lagos,6.5244,3.3792,BEN-EXISTING,false,false,false,false,false,false,,,,,,,legit,Flat import example: baseline history row
+IMP-05,CUST-IMP-A,2026-12-06T10:00:00Z,60,USD,online,approved,Lagos,6.5244,3.3792,BEN-EXISTING,false,false,false,false,false,false,,,,,,,legit,Flat import example: baseline history row
+IMP-06,CUST-IMP-A,2026-12-10T10:00:00Z,66,USD,online,approved,Lagos,6.5244,3.3792,BEN-EXISTING,false,false,false,false,false,false,,,,,,,legit,Flat import example: baseline history row
+IMP-07,CUST-IMP-A,2026-12-14T02:10:00Z,3400,USD,online,approved,Lagos,6.5244,3.3792,BEN-NEW-IMP,true,true,false,true,false,false,,"password_reset@2026-12-14T01:20:00Z;contact_change@2026-12-14T01:38:00Z;beneficiary_added@2026-12-14T02:02:00Z",,,,,fraud,Flat import example: ATO sequence encoded in the events column
+IMP-08,CUST-IMP-B,2026-12-14T09:00:00Z,120,USD,ecommerce,approved,Lagos,6.5244,3.3792,,false,false,false,false,false,false,,,,,,,legit,Flat import example: ordinary purchase
+IMP-09,CUST-IMP-B,2026-12-14T09:20:00Z,1,USD,ecommerce,declined,Lagos,6.5244,3.3792,,false,true,false,false,true,false,,,,,,,,Flat import example: small decline (unlabelled history row) row that feeds card-testing history
+IMP-10,CUST-IMP-B,2026-12-14T09:35:00Z,1,USD,ecommerce,declined,Lagos,6.5244,3.3792,,false,true,false,false,true,false,,,,,,,,Flat import example: small decline (unlabelled history row) row that feeds card-testing history
+IMP-11,CUST-IMP-B,2026-12-14T09:50:00Z,1,USD,ecommerce,declined,Lagos,6.5244,3.3792,,false,true,false,false,true,false,,,,,,,,Flat import example: small decline (unlabelled history row) row that feeds card-testing history
+IMP-12,CUST-IMP-B,2026-12-14T10:05:00Z,850,USD,ecommerce,approved,Lagos,6.5244,3.3792,,false,true,false,false,true,false,,,,,,,fraud,Flat import example: purchase after small declines

@@ -1,0 +1,4262 @@
+{
+  "description": "SentinelPay synthetic labelled sample set. Invented data; labels are ground truth by construction for this sample only. Not production data, not production performance.",
+  "generatedFrom": "src/sample-data.js",
+  "transactions": [
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": true,
+      "deviceIsNew": true,
+      "ipVpn": false,
+      "ipTor": true,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-01T02:14:00.000Z",
+          "amount": 45,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-05T02:14:00.000Z",
+          "amount": 60,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-09T02:14:00.000Z",
+          "amount": 52,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-13T02:14:00.000Z",
+          "amount": 80,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-17T02:14:00.000Z",
+          "amount": 38,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-21T02:14:00.000Z",
+          "amount": 65,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-25T02:14:00.000Z",
+          "amount": 55,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-29T02:14:00.000Z",
+          "amount": 70,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-02T01:49:00.000Z",
+          "amount": 20,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-02T01:59:00.000Z",
+          "amount": 35,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [
+        {
+          "type": "password_reset",
+          "timestamp": "2026-12-02T01:24:00.000Z"
+        },
+        {
+          "type": "contact_change",
+          "timestamp": "2026-12-02T01:36:00.000Z"
+        },
+        {
+          "type": "beneficiary_added",
+          "timestamp": "2026-12-02T02:05:00.000Z"
+        }
+      ],
+      "id": "F01",
+      "customerId": "CUST-F01",
+      "label": "fraud",
+      "scenario": "ATO: reset -> contact change -> new beneficiary -> cash-out over Tor",
+      "timestamp": "2026-12-02T02:14:00Z",
+      "amount": 3800,
+      "beneficiaryId": "BEN-NEW-01"
+    },
+    {
+      "currency": "USD",
+      "channel": "ecommerce",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": true,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-01T11:40:00.000Z",
+          "amount": 60,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-05T11:40:00.000Z",
+          "amount": 85,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-09T11:40:00.000Z",
+          "amount": 70,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-13T11:40:00.000Z",
+          "amount": 95,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-17T11:40:00.000Z",
+          "amount": 55,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-21T11:40:00.000Z",
+          "amount": 80,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-25T11:40:00.000Z",
+          "amount": 75,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-29T11:40:00.000Z",
+          "amount": 90,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-02T10:45:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-02T10:51:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-02T10:57:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-02T11:03:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-02T11:09:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-02T11:15:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-02T11:21:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-02T11:27:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-02T11:33:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "F02",
+      "customerId": "CUST-F02",
+      "label": "fraud",
+      "scenario": "Card testing: 9 small declines in under an hour, then a purchase",
+      "timestamp": "2026-12-02T11:40:00Z",
+      "amount": 520
+    },
+    {
+      "currency": "USD",
+      "channel": "card_present",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": true,
+      "ipVpn": true,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "history": [
+        {
+          "timestamp": "2026-11-02T16:05:00.000Z",
+          "amount": 45,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-06T16:05:00.000Z",
+          "amount": 60,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-10T16:05:00.000Z",
+          "amount": 52,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-14T16:05:00.000Z",
+          "amount": 80,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-18T16:05:00.000Z",
+          "amount": 38,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-22T16:05:00.000Z",
+          "amount": 65,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-26T16:05:00.000Z",
+          "amount": 55,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-30T16:05:00.000Z",
+          "amount": 70,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-03T14:05:00.000Z",
+          "amount": 60,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "F03",
+      "customerId": "CUST-F03",
+      "label": "fraud",
+      "scenario": "Stolen card used in London 2h after a Lagos transaction",
+      "timestamp": "2026-12-03T16:05:00Z",
+      "amount": 900
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": true,
+      "deviceIsNew": true,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-02T21:30:00.000Z",
+          "amount": 45,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-06T21:30:00.000Z",
+          "amount": 60,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-10T21:30:00.000Z",
+          "amount": 52,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-14T21:30:00.000Z",
+          "amount": 80,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-18T21:30:00.000Z",
+          "amount": 38,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-22T21:30:00.000Z",
+          "amount": 65,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-26T21:30:00.000Z",
+          "amount": 55,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-30T21:30:00.000Z",
+          "amount": 70,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-03T20:40:00.000Z",
+          "amount": 300,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-03T20:48:00.000Z",
+          "amount": 300,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-03T20:56:00.000Z",
+          "amount": 300,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-03T21:04:00.000Z",
+          "amount": 300,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-03T21:12:00.000Z",
+          "amount": 300,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-03T21:20:00.000Z",
+          "amount": 300,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "F04",
+      "customerId": "CUST-F04",
+      "label": "fraud",
+      "scenario": "Velocity burst: 6 transfers in 50 minutes, then a larger one",
+      "timestamp": "2026-12-03T21:30:00Z",
+      "amount": 800,
+      "beneficiaryId": "BEN-NEW-04"
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": true,
+      "deviceIsNew": true,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-03T09:12:00.000Z",
+          "amount": 150,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-07T09:12:00.000Z",
+          "amount": 220,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-11T09:12:00.000Z",
+          "amount": 190,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-15T09:12:00.000Z",
+          "amount": 260,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-19T09:12:00.000Z",
+          "amount": 140,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-23T09:12:00.000Z",
+          "amount": 210,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-27T09:12:00.000Z",
+          "amount": 175,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-01T09:12:00.000Z",
+          "amount": 240,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [
+        {
+          "type": "beneficiary_added",
+          "timestamp": "2026-12-04T08:42:00.000Z"
+        }
+      ],
+      "id": "F05",
+      "customerId": "CUST-F05",
+      "label": "fraud",
+      "scenario": "Mule account: inbound from 18 senders, 95% forwarded in minutes",
+      "timestamp": "2026-12-04T09:12:00Z",
+      "amount": 9000,
+      "beneficiaryId": "BEN-NEW-05",
+      "accountActivity": {
+        "distinctInboundSenders24h": 18,
+        "inboundCount24h": 22,
+        "inboundAmount24h": 9500,
+        "minutesSinceLastInbound": 25
+      }
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": true,
+      "deviceIsNew": false,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-03T14:48:00.000Z",
+          "amount": 180,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-07T14:48:00.000Z",
+          "amount": 240,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-11T14:48:00.000Z",
+          "amount": 210,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-15T14:48:00.000Z",
+          "amount": 320,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-19T14:48:00.000Z",
+          "amount": 160,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-23T14:48:00.000Z",
+          "amount": 260,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-27T14:48:00.000Z",
+          "amount": 225,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-01T14:48:00.000Z",
+          "amount": 290,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-04T14:13:00.000Z",
+          "amount": 10,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-04T14:28:00.000Z",
+          "amount": 25,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [
+        {
+          "type": "beneficiary_added",
+          "timestamp": "2026-12-04T14:40:00.000Z"
+        }
+      ],
+      "id": "F06",
+      "customerId": "CUST-F06",
+      "label": "fraud",
+      "scenario": "APP scam: victim pays a new beneficiary on their own device (hard to catch)",
+      "timestamp": "2026-12-04T14:48:00Z",
+      "amount": 5200,
+      "beneficiaryId": "BEN-NEW-06"
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": true,
+      "deviceIsNew": true,
+      "ipVpn": false,
+      "ipTor": true,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-04T03:22:00.000Z",
+          "amount": 180,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-08T03:22:00.000Z",
+          "amount": 240,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-12T03:22:00.000Z",
+          "amount": 210,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-16T03:22:00.000Z",
+          "amount": 320,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-20T03:22:00.000Z",
+          "amount": 160,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-24T03:22:00.000Z",
+          "amount": 260,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-28T03:22:00.000Z",
+          "amount": 225,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-02T03:22:00.000Z",
+          "amount": 290,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [
+        {
+          "type": "password_reset",
+          "timestamp": "2026-12-05T01:52:00.000Z"
+        }
+      ],
+      "id": "F07",
+      "customerId": "CUST-F07",
+      "label": "fraud",
+      "scenario": "New device over Tor after a password reset, large transfer",
+      "timestamp": "2026-12-05T03:22:00Z",
+      "amount": 2600,
+      "beneficiaryId": "BEN-NEW-07"
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": true,
+      "deviceIsNew": true,
+      "ipVpn": true,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-04T18:10:00.000Z",
+          "amount": 180,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-08T18:10:00.000Z",
+          "amount": 240,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-12T18:10:00.000Z",
+          "amount": 210,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-16T18:10:00.000Z",
+          "amount": 320,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-20T18:10:00.000Z",
+          "amount": 160,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-24T18:10:00.000Z",
+          "amount": 260,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-28T18:10:00.000Z",
+          "amount": 225,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-02T18:10:00.000Z",
+          "amount": 290,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-05T17:30:00.000Z",
+          "amount": 15,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-05T17:48:00.000Z",
+          "amount": 40,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [
+        {
+          "type": "password_reset",
+          "timestamp": "2026-12-05T15:10:00.000Z"
+        },
+        {
+          "type": "contact_change",
+          "timestamp": "2026-12-05T15:40:00.000Z"
+        },
+        {
+          "type": "beneficiary_added",
+          "timestamp": "2026-12-05T15:20:00.000Z"
+        }
+      ],
+      "id": "F08",
+      "customerId": "CUST-F08",
+      "label": "fraud",
+      "scenario": "ATO partial: reset + contact change, probes, then payment",
+      "timestamp": "2026-12-05T18:10:00Z",
+      "amount": 950,
+      "beneficiaryId": "BEN-NEW-08"
+    },
+    {
+      "currency": "USD",
+      "channel": "ecommerce",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": true,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-05T08:35:00.000Z",
+          "amount": 45,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-09T08:35:00.000Z",
+          "amount": 60,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-13T08:35:00.000Z",
+          "amount": 52,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-17T08:35:00.000Z",
+          "amount": 80,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-21T08:35:00.000Z",
+          "amount": 38,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-25T08:35:00.000Z",
+          "amount": 65,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-29T08:35:00.000Z",
+          "amount": 55,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-03T08:35:00.000Z",
+          "amount": 70,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-06T07:50:00.000Z",
+          "amount": 2,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-06T08:00:00.000Z",
+          "amount": 2,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-06T08:10:00.000Z",
+          "amount": 2,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-06T08:23:00.000Z",
+          "amount": 2,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "F09",
+      "customerId": "CUST-F09",
+      "label": "fraud",
+      "scenario": "Small-scale card testing: 4 declines then a modest purchase",
+      "timestamp": "2026-12-06T08:35:00Z",
+      "amount": 180
+    },
+    {
+      "currency": "USD",
+      "channel": "ecommerce",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": true,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": true,
+      "ipDatacenter": false,
+      "city": "Dubai",
+      "lat": 25.2048,
+      "lon": 55.2708,
+      "history": [
+        {
+          "timestamp": "2026-11-05T20:15:00.000Z",
+          "amount": 45,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-09T20:15:00.000Z",
+          "amount": 60,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-13T20:15:00.000Z",
+          "amount": 52,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-17T20:15:00.000Z",
+          "amount": 80,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-21T20:15:00.000Z",
+          "amount": 38,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-25T20:15:00.000Z",
+          "amount": 65,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-29T20:15:00.000Z",
+          "amount": 55,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-03T20:15:00.000Z",
+          "amount": 70,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-06T17:15:00.000Z",
+          "amount": 55,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-06T19:25:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Dubai",
+          "lat": 25.2048,
+          "lon": 55.2708
+        },
+        {
+          "timestamp": "2026-12-06T19:35:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Dubai",
+          "lat": 25.2048,
+          "lon": 55.2708
+        },
+        {
+          "timestamp": "2026-12-06T19:45:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Dubai",
+          "lat": 25.2048,
+          "lon": 55.2708
+        },
+        {
+          "timestamp": "2026-12-06T19:55:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Dubai",
+          "lat": 25.2048,
+          "lon": 55.2708
+        },
+        {
+          "timestamp": "2026-12-06T20:05:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Dubai",
+          "lat": 25.2048,
+          "lon": 55.2708
+        }
+      ],
+      "events": [],
+      "id": "F10",
+      "customerId": "CUST-F10",
+      "label": "fraud",
+      "scenario": "Card testing from Dubai hours after Lagos activity",
+      "timestamp": "2026-12-06T20:15:00Z",
+      "amount": 1400
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": true,
+      "deviceIsNew": false,
+      "ipVpn": true,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-06T01:05:00.000Z",
+          "amount": 180,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-10T01:05:00.000Z",
+          "amount": 240,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-14T01:05:00.000Z",
+          "amount": 210,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-18T01:05:00.000Z",
+          "amount": 320,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-22T01:05:00.000Z",
+          "amount": 160,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-26T01:05:00.000Z",
+          "amount": 260,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-30T01:05:00.000Z",
+          "amount": 225,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-04T01:05:00.000Z",
+          "amount": 290,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [
+        {
+          "type": "password_reset",
+          "timestamp": "2026-12-06T23:55:00.000Z"
+        },
+        {
+          "type": "beneficiary_added",
+          "timestamp": "2026-12-07T00:59:00.000Z"
+        }
+      ],
+      "id": "F11",
+      "customerId": "CUST-F11",
+      "label": "fraud",
+      "scenario": "New beneficiary paid within minutes over VPN after reset",
+      "timestamp": "2026-12-07T01:05:00Z",
+      "amount": 1750,
+      "beneficiaryId": "BEN-NEW-11"
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": true,
+      "deviceIsNew": false,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-06T13:44:00.000Z",
+          "amount": 420,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-10T13:44:00.000Z",
+          "amount": 560,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-14T13:44:00.000Z",
+          "amount": 480,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-18T13:44:00.000Z",
+          "amount": 640,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-22T13:44:00.000Z",
+          "amount": 390,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-26T13:44:00.000Z",
+          "amount": 520,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-30T13:44:00.000Z",
+          "amount": 460,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-04T13:44:00.000Z",
+          "amount": 600,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-07T12:49:00.000Z",
+          "amount": 1500,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-07T13:06:00.000Z",
+          "amount": 1500,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-07T13:24:00.000Z",
+          "amount": 1500,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "F12",
+      "customerId": "CUST-F12",
+      "label": "fraud",
+      "scenario": "Mule forwarding with outbound velocity",
+      "timestamp": "2026-12-07T13:44:00Z",
+      "amount": 4000,
+      "beneficiaryId": "BEN-NEW-12",
+      "accountActivity": {
+        "distinctInboundSenders24h": 11,
+        "inboundCount24h": 14,
+        "inboundAmount24h": 4300,
+        "minutesSinceLastInbound": 40
+      }
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": true,
+      "ipVpn": false,
+      "ipTor": true,
+      "ipProxy": false,
+      "ipDatacenter": true,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-07T04:18:00.000Z",
+          "amount": 180,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-11T04:18:00.000Z",
+          "amount": 240,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-15T04:18:00.000Z",
+          "amount": 210,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-19T04:18:00.000Z",
+          "amount": 320,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-23T04:18:00.000Z",
+          "amount": 160,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-27T04:18:00.000Z",
+          "amount": 260,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-01T04:18:00.000Z",
+          "amount": 225,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-05T04:18:00.000Z",
+          "amount": 290,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-08T03:30:00.000Z",
+          "amount": 600,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-08T03:39:00.000Z",
+          "amount": 600,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-08T03:48:00.000Z",
+          "amount": 600,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-08T03:57:00.000Z",
+          "amount": 600,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-08T04:06:00.000Z",
+          "amount": 600,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "F13",
+      "customerId": "CUST-F13",
+      "label": "fraud",
+      "scenario": "Velocity + Tor + amount anomaly cash-out",
+      "timestamp": "2026-12-08T04:18:00Z",
+      "amount": 3200
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": true,
+      "deviceIsNew": true,
+      "ipVpn": true,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-07T19:26:00.000Z",
+          "amount": 180,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-11T19:26:00.000Z",
+          "amount": 240,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-15T19:26:00.000Z",
+          "amount": 210,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-19T19:26:00.000Z",
+          "amount": 320,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-23T19:26:00.000Z",
+          "amount": 160,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-27T19:26:00.000Z",
+          "amount": 260,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-01T19:26:00.000Z",
+          "amount": 225,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-05T19:26:00.000Z",
+          "amount": 290,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-08T18:56:00.000Z",
+          "amount": 12,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-08T19:08:00.000Z",
+          "amount": 28,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [
+        {
+          "type": "password_reset",
+          "timestamp": "2026-12-08T18:21:00.000Z"
+        },
+        {
+          "type": "contact_change",
+          "timestamp": "2026-12-08T18:41:00.000Z"
+        },
+        {
+          "type": "beneficiary_added",
+          "timestamp": "2026-12-08T19:14:00.000Z"
+        }
+      ],
+      "id": "F14",
+      "customerId": "CUST-F14",
+      "label": "fraud",
+      "scenario": "Full ATO sequence but a deliberately modest amount",
+      "timestamp": "2026-12-08T19:26:00Z",
+      "amount": 460,
+      "beneficiaryId": "BEN-NEW-14"
+    },
+    {
+      "currency": "USD",
+      "channel": "card_present",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": true,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "history": [
+        {
+          "timestamp": "2026-11-08T10:02:00.000Z",
+          "amount": 180,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-12T10:02:00.000Z",
+          "amount": 240,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-16T10:02:00.000Z",
+          "amount": 210,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-20T10:02:00.000Z",
+          "amount": 320,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-24T10:02:00.000Z",
+          "amount": 160,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-28T10:02:00.000Z",
+          "amount": 260,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-02T10:02:00.000Z",
+          "amount": 225,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-06T10:02:00.000Z",
+          "amount": 290,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-09T03:32:00.000Z",
+          "amount": 70,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "F15",
+      "customerId": "CUST-F15",
+      "label": "fraud",
+      "scenario": "Paris purchase at flight-plausible speed after Lagos (borderline)",
+      "timestamp": "2026-12-09T10:02:00Z",
+      "amount": 1150
+    },
+    {
+      "currency": "USD",
+      "channel": "ecommerce",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": true,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": true,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-08T22:51:00.000Z",
+          "amount": 70,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-12T22:51:00.000Z",
+          "amount": 95,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-16T22:51:00.000Z",
+          "amount": 80,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-20T22:51:00.000Z",
+          "amount": 110,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-24T22:51:00.000Z",
+          "amount": 65,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-28T22:51:00.000Z",
+          "amount": 90,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-02T22:51:00.000Z",
+          "amount": 85,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-06T22:51:00.000Z",
+          "amount": 100,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-09T21:53:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-09T21:58:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-09T22:03:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-09T22:08:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-09T22:13:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-09T22:18:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-09T22:23:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-09T22:28:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-09T22:33:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-09T22:38:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-09T22:42:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-09T22:46:00.000Z",
+          "amount": 1,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "F16",
+      "customerId": "CUST-F16",
+      "label": "fraud",
+      "scenario": "Heavy card testing: 12 small declines, then electronics purchase",
+      "timestamp": "2026-12-09T22:51:00Z",
+      "amount": 980
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": true,
+      "deviceIsNew": true,
+      "ipVpn": true,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-09T06:37:00.000Z",
+          "amount": 180,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-13T06:37:00.000Z",
+          "amount": 240,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-17T06:37:00.000Z",
+          "amount": 210,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-21T06:37:00.000Z",
+          "amount": 320,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-25T06:37:00.000Z",
+          "amount": 160,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-29T06:37:00.000Z",
+          "amount": 260,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-03T06:37:00.000Z",
+          "amount": 225,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-07T06:37:00.000Z",
+          "amount": 290,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [
+        {
+          "type": "password_reset",
+          "timestamp": "2026-12-10T02:37:00.000Z"
+        },
+        {
+          "type": "contact_change",
+          "timestamp": "2026-12-10T03:17:00.000Z"
+        },
+        {
+          "type": "beneficiary_added",
+          "timestamp": "2026-12-10T06:12:00.000Z"
+        }
+      ],
+      "id": "F17",
+      "customerId": "CUST-F17",
+      "label": "fraud",
+      "scenario": "Taken-over account used as mule: ATO sequence + many senders",
+      "timestamp": "2026-12-10T06:37:00Z",
+      "amount": 6000,
+      "beneficiaryId": "BEN-NEW-17",
+      "accountActivity": {
+        "distinctInboundSenders24h": 9,
+        "inboundCount24h": 11,
+        "inboundAmount24h": 6400,
+        "minutesSinceLastInbound": 55
+      }
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": false,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-09T15:19:00.000Z",
+          "amount": 400,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-13T15:19:00.000Z",
+          "amount": 520,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-17T15:19:00.000Z",
+          "amount": 610,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-21T15:19:00.000Z",
+          "amount": 480,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-25T15:19:00.000Z",
+          "amount": 550,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-29T15:19:00.000Z",
+          "amount": 700,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-03T15:19:00.000Z",
+          "amount": 460,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-07T15:19:00.000Z",
+          "amount": 590,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "F18",
+      "customerId": "CUST-F18",
+      "label": "fraud",
+      "scenario": "Single-signal fraud: huge amount, everything else looks normal",
+      "timestamp": "2026-12-10T15:19:00Z",
+      "amount": 7500,
+      "beneficiaryId": "BEN-EXISTING-18"
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": true,
+      "deviceIsNew": true,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": true,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-10T00:44:00.000Z",
+          "amount": 180,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-14T00:44:00.000Z",
+          "amount": 240,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-18T00:44:00.000Z",
+          "amount": 210,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-22T00:44:00.000Z",
+          "amount": 320,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-26T00:44:00.000Z",
+          "amount": 160,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-30T00:44:00.000Z",
+          "amount": 260,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-04T00:44:00.000Z",
+          "amount": 225,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-08T00:44:00.000Z",
+          "amount": 290,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [
+        {
+          "type": "contact_change",
+          "timestamp": "2026-12-10T23:09:00.000Z"
+        },
+        {
+          "type": "beneficiary_added",
+          "timestamp": "2026-12-11T00:30:00.000Z"
+        }
+      ],
+      "id": "F19",
+      "customerId": "CUST-F19",
+      "label": "fraud",
+      "scenario": "Contact change + new beneficiary + new device, large payment",
+      "timestamp": "2026-12-11T00:44:00Z",
+      "amount": 2900,
+      "beneficiaryId": "BEN-NEW-19"
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": false,
+      "ipVpn": true,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-10T12:08:00.000Z",
+          "amount": 180,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-14T12:08:00.000Z",
+          "amount": 240,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-18T12:08:00.000Z",
+          "amount": 210,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-22T12:08:00.000Z",
+          "amount": 320,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-26T12:08:00.000Z",
+          "amount": 160,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-30T12:08:00.000Z",
+          "amount": 260,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-04T12:08:00.000Z",
+          "amount": 225,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-08T12:08:00.000Z",
+          "amount": 290,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "F20",
+      "customerId": "CUST-F20",
+      "label": "fraud",
+      "scenario": "Low-and-slow fraud: near-normal amount over VPN (expected miss)",
+      "timestamp": "2026-12-11T12:08:00Z",
+      "amount": 440,
+      "beneficiaryId": "BEN-EXISTING-20"
+    },
+    {
+      "currency": "USD",
+      "channel": "card_present",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": false,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-01T10:20:00.000Z",
+          "amount": 45,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-05T10:20:00.000Z",
+          "amount": 60,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-09T10:20:00.000Z",
+          "amount": 52,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-13T10:20:00.000Z",
+          "amount": 80,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-17T10:20:00.000Z",
+          "amount": 38,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-21T10:20:00.000Z",
+          "amount": 65,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-25T10:20:00.000Z",
+          "amount": 55,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-29T10:20:00.000Z",
+          "amount": 70,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "L01",
+      "customerId": "CUST-L01",
+      "label": "legit",
+      "scenario": "Weekly groceries, known device, typical amount",
+      "timestamp": "2026-12-02T10:20:00Z",
+      "amount": 64
+    },
+    {
+      "currency": "USD",
+      "channel": "ecommerce",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": false,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-01T15:33:00.000Z",
+          "amount": 400,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-05T15:33:00.000Z",
+          "amount": 520,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-09T15:33:00.000Z",
+          "amount": 610,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-13T15:33:00.000Z",
+          "amount": 480,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-17T15:33:00.000Z",
+          "amount": 550,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-21T15:33:00.000Z",
+          "amount": 700,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-25T15:33:00.000Z",
+          "amount": 460,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-29T15:33:00.000Z",
+          "amount": 590,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "L02",
+      "customerId": "CUST-L02",
+      "label": "legit",
+      "scenario": "Higher spender's normal large purchase",
+      "timestamp": "2026-12-02T15:33:00Z",
+      "amount": 900
+    },
+    {
+      "currency": "USD",
+      "channel": "card_present",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": false,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "history": [
+        {
+          "timestamp": "2026-11-02T08:12:00.000Z",
+          "amount": 180,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-06T08:12:00.000Z",
+          "amount": 240,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-10T08:12:00.000Z",
+          "amount": 210,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-14T08:12:00.000Z",
+          "amount": 320,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-18T08:12:00.000Z",
+          "amount": 160,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-22T08:12:00.000Z",
+          "amount": 260,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-26T08:12:00.000Z",
+          "amount": 225,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-30T08:12:00.000Z",
+          "amount": 290,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-02T23:12:00.000Z",
+          "amount": 85,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "L03",
+      "customerId": "CUST-L03",
+      "label": "legit",
+      "scenario": "Flight to London, hotel payment 9h after Lagos transaction",
+      "timestamp": "2026-12-03T08:12:00Z",
+      "amount": 420
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": true,
+      "ipVpn": true,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-02T19:47:00.000Z",
+          "amount": 90,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-06T19:47:00.000Z",
+          "amount": 140,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-10T19:47:00.000Z",
+          "amount": 110,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-14T19:47:00.000Z",
+          "amount": 160,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-18T19:47:00.000Z",
+          "amount": 85,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-22T19:47:00.000Z",
+          "amount": 125,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-26T19:47:00.000Z",
+          "amount": 105,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-30T19:47:00.000Z",
+          "amount": 150,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "L04",
+      "customerId": "CUST-L04",
+      "label": "legit",
+      "scenario": "New phone, home VPN, typical amount",
+      "timestamp": "2026-12-03T19:47:00Z",
+      "amount": 130
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": false,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-03T09:00:00.000Z",
+          "amount": 320,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-07T09:00:00.000Z",
+          "amount": 450,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-11T09:00:00.000Z",
+          "amount": 380,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-15T09:00:00.000Z",
+          "amount": 520,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-19T09:00:00.000Z",
+          "amount": 300,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-23T09:00:00.000Z",
+          "amount": 410,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-27T09:00:00.000Z",
+          "amount": 360,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-01T09:00:00.000Z",
+          "amount": 480,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "L05",
+      "customerId": "CUST-L05",
+      "label": "legit",
+      "scenario": "Monthly rent: round amount to an existing landlord",
+      "timestamp": "2026-12-04T09:00:00Z",
+      "amount": 1500,
+      "beneficiaryId": "BEN-LANDLORD",
+      "accountActivity": {
+        "distinctInboundSenders24h": 1,
+        "inboundCount24h": 1,
+        "inboundAmount24h": 6000,
+        "minutesSinceLastInbound": 600
+      }
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": true,
+      "deviceIsNew": false,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-03T16:25:00.000Z",
+          "amount": 180,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-07T16:25:00.000Z",
+          "amount": 240,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-11T16:25:00.000Z",
+          "amount": 210,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-15T16:25:00.000Z",
+          "amount": 320,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-19T16:25:00.000Z",
+          "amount": 160,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-23T16:25:00.000Z",
+          "amount": 260,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-27T16:25:00.000Z",
+          "amount": 225,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-01T16:25:00.000Z",
+          "amount": 290,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [
+        {
+          "type": "beneficiary_added",
+          "timestamp": "2026-12-03T18:45:00.000Z"
+        }
+      ],
+      "id": "L06",
+      "customerId": "CUST-L06",
+      "label": "legit",
+      "scenario": "New landlord beneficiary added the day before paying",
+      "timestamp": "2026-12-04T16:25:00Z",
+      "amount": 580,
+      "beneficiaryId": "BEN-NEW-L06"
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": false,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-04T11:15:00.000Z",
+          "amount": 1200,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-08T11:15:00.000Z",
+          "amount": 1800,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-12T11:15:00.000Z",
+          "amount": 1500,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-16T11:15:00.000Z",
+          "amount": 2200,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-20T11:15:00.000Z",
+          "amount": 900,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-24T11:15:00.000Z",
+          "amount": 1600,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-28T11:15:00.000Z",
+          "amount": 1400,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-02T11:15:00.000Z",
+          "amount": 2000,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-05T06:15:00.000Z",
+          "amount": 900,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-05T08:15:00.000Z",
+          "amount": 1100,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "L07",
+      "customerId": "CUST-L07",
+      "label": "legit",
+      "scenario": "Business paying a supplier after customer receipts (mule-like shape)",
+      "timestamp": "2026-12-05T11:15:00Z",
+      "amount": 16000,
+      "beneficiaryId": "BEN-SUPPLIER",
+      "accountActivity": {
+        "distinctInboundSenders24h": 12,
+        "inboundCount24h": 15,
+        "inboundAmount24h": 20000,
+        "minutesSinceLastInbound": 300
+      }
+    },
+    {
+      "currency": "USD",
+      "channel": "ecommerce",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": false,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-04T17:40:00.000Z",
+          "amount": 45,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-08T17:40:00.000Z",
+          "amount": 60,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-12T17:40:00.000Z",
+          "amount": 52,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-16T17:40:00.000Z",
+          "amount": 80,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-20T17:40:00.000Z",
+          "amount": 38,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-24T17:40:00.000Z",
+          "amount": 65,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-28T17:40:00.000Z",
+          "amount": 55,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-02T17:40:00.000Z",
+          "amount": 70,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-05T16:48:00.000Z",
+          "amount": 30,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-05T17:02:00.000Z",
+          "amount": 30,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-05T17:16:00.000Z",
+          "amount": 30,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-05T17:29:00.000Z",
+          "amount": 30,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "L08",
+      "customerId": "CUST-L08",
+      "label": "legit",
+      "scenario": "Shopping spree: several small purchases in an hour",
+      "timestamp": "2026-12-05T17:40:00Z",
+      "amount": 115
+    },
+    {
+      "currency": "USD",
+      "channel": "card_present",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": false,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-05T13:05:00.000Z",
+          "amount": 45,
+          "status": "approved",
+          "city": "Accra",
+          "lat": 5.6037,
+          "lon": -0.187
+        },
+        {
+          "timestamp": "2026-11-09T13:05:00.000Z",
+          "amount": 60,
+          "status": "approved",
+          "city": "Accra",
+          "lat": 5.6037,
+          "lon": -0.187
+        },
+        {
+          "timestamp": "2026-11-13T13:05:00.000Z",
+          "amount": 52,
+          "status": "approved",
+          "city": "Accra",
+          "lat": 5.6037,
+          "lon": -0.187
+        },
+        {
+          "timestamp": "2026-11-17T13:05:00.000Z",
+          "amount": 80,
+          "status": "approved",
+          "city": "Accra",
+          "lat": 5.6037,
+          "lon": -0.187
+        },
+        {
+          "timestamp": "2026-11-21T13:05:00.000Z",
+          "amount": 38,
+          "status": "approved",
+          "city": "Accra",
+          "lat": 5.6037,
+          "lon": -0.187
+        },
+        {
+          "timestamp": "2026-11-25T13:05:00.000Z",
+          "amount": 65,
+          "status": "approved",
+          "city": "Accra",
+          "lat": 5.6037,
+          "lon": -0.187
+        },
+        {
+          "timestamp": "2026-11-29T13:05:00.000Z",
+          "amount": 55,
+          "status": "approved",
+          "city": "Accra",
+          "lat": 5.6037,
+          "lon": -0.187
+        },
+        {
+          "timestamp": "2026-12-03T13:05:00.000Z",
+          "amount": 70,
+          "status": "approved",
+          "city": "Accra",
+          "lat": 5.6037,
+          "lon": -0.187
+        },
+        {
+          "timestamp": "2026-12-06T10:35:00.000Z",
+          "amount": 40,
+          "status": "approved",
+          "city": "Accra",
+          "lat": 5.6037,
+          "lon": -0.187
+        }
+      ],
+      "events": [],
+      "id": "L09",
+      "customerId": "CUST-L09",
+      "label": "legit",
+      "scenario": "Accra to Lagos flight, payment after landing",
+      "timestamp": "2026-12-06T13:05:00Z",
+      "amount": 95
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": false,
+      "ipVpn": false,
+      "ipTor": true,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-05T21:18:00.000Z",
+          "amount": 180,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-09T21:18:00.000Z",
+          "amount": 240,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-13T21:18:00.000Z",
+          "amount": 210,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-17T21:18:00.000Z",
+          "amount": 320,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-21T21:18:00.000Z",
+          "amount": 160,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-25T21:18:00.000Z",
+          "amount": 260,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-29T21:18:00.000Z",
+          "amount": 225,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-03T21:18:00.000Z",
+          "amount": 290,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "L10",
+      "customerId": "CUST-L10",
+      "label": "legit",
+      "scenario": "Privacy-conscious user paying over Tor, typical amount",
+      "timestamp": "2026-12-06T21:18:00Z",
+      "amount": 210
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": false,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-06T09:31:00.000Z",
+          "amount": 180,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-10T09:31:00.000Z",
+          "amount": 240,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-14T09:31:00.000Z",
+          "amount": 210,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-18T09:31:00.000Z",
+          "amount": 320,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-22T09:31:00.000Z",
+          "amount": 160,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-26T09:31:00.000Z",
+          "amount": 260,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-30T09:31:00.000Z",
+          "amount": 225,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-04T09:31:00.000Z",
+          "amount": 290,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [
+        {
+          "type": "password_reset",
+          "timestamp": "2026-12-07T09:01:00.000Z"
+        }
+      ],
+      "id": "L11",
+      "customerId": "CUST-L11",
+      "label": "legit",
+      "scenario": "Forgot password, reset, then a normal payment",
+      "timestamp": "2026-12-07T09:31:00Z",
+      "amount": 175,
+      "beneficiaryId": "BEN-EXISTING-L11"
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": false,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-06T14:56:00.000Z",
+          "amount": 180,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-10T14:56:00.000Z",
+          "amount": 240,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-14T14:56:00.000Z",
+          "amount": 210,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-18T14:56:00.000Z",
+          "amount": 320,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-22T14:56:00.000Z",
+          "amount": 160,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-26T14:56:00.000Z",
+          "amount": 260,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-30T14:56:00.000Z",
+          "amount": 225,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-04T14:56:00.000Z",
+          "amount": 290,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [
+        {
+          "type": "contact_change",
+          "timestamp": "2026-12-06T18:56:00.000Z"
+        }
+      ],
+      "id": "L12",
+      "customerId": "CUST-L12",
+      "label": "legit",
+      "scenario": "Changed email yesterday, slightly larger than usual payment",
+      "timestamp": "2026-12-07T14:56:00Z",
+      "amount": 445
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": true,
+      "deviceIsNew": false,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-07T10:44:00.000Z",
+          "amount": 180,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-11T10:44:00.000Z",
+          "amount": 240,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-15T10:44:00.000Z",
+          "amount": 210,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-19T10:44:00.000Z",
+          "amount": 320,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-23T10:44:00.000Z",
+          "amount": 160,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-27T10:44:00.000Z",
+          "amount": 260,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-01T10:44:00.000Z",
+          "amount": 225,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-05T10:44:00.000Z",
+          "amount": 290,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [
+        {
+          "type": "beneficiary_added",
+          "timestamp": "2026-12-06T10:44:00.000Z"
+        }
+      ],
+      "id": "L13",
+      "customerId": "CUST-L13",
+      "label": "legit",
+      "scenario": "Tuition payment to a beneficiary added two days earlier",
+      "timestamp": "2026-12-08T10:44:00Z",
+      "amount": 1400,
+      "beneficiaryId": "BEN-UNIVERSITY"
+    },
+    {
+      "currency": "USD",
+      "channel": "card_present",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": false,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-07T16:29:00.000Z",
+          "amount": 45,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-11T16:29:00.000Z",
+          "amount": 60,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-15T16:29:00.000Z",
+          "amount": 52,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-19T16:29:00.000Z",
+          "amount": 80,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-23T16:29:00.000Z",
+          "amount": 38,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-27T16:29:00.000Z",
+          "amount": 65,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-01T16:29:00.000Z",
+          "amount": 55,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-05T16:29:00.000Z",
+          "amount": 70,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-08T16:09:00.000Z",
+          "amount": 5,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-08T16:20:00.000Z",
+          "amount": 5,
+          "status": "declined",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "L14",
+      "customerId": "CUST-L14",
+      "label": "legit",
+      "scenario": "Two small declines (wrong PIN amounts) then success",
+      "timestamp": "2026-12-08T16:29:00Z",
+      "amount": 72
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": false,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-08T12:37:00.000Z",
+          "amount": 190,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-12T12:37:00.000Z",
+          "amount": 280,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-16T12:37:00.000Z",
+          "amount": 240,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-20T12:37:00.000Z",
+          "amount": 330,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-24T12:37:00.000Z",
+          "amount": 175,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-28T12:37:00.000Z",
+          "amount": 260,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-02T12:37:00.000Z",
+          "amount": 225,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-06T12:37:00.000Z",
+          "amount": 300,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "L15",
+      "customerId": "CUST-L15",
+      "label": "legit",
+      "scenario": "Family pooling contributions, forwarded for a project",
+      "timestamp": "2026-12-09T12:37:00Z",
+      "amount": 2700,
+      "beneficiaryId": "BEN-FAMILY-PROJECT",
+      "accountActivity": {
+        "distinctInboundSenders24h": 5,
+        "inboundCount24h": 6,
+        "inboundAmount24h": 3000,
+        "minutesSinceLastInbound": 45
+      }
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": true,
+      "deviceIsNew": true,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-08T18:03:00.000Z",
+          "amount": 180,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-12T18:03:00.000Z",
+          "amount": 240,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-16T18:03:00.000Z",
+          "amount": 210,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-20T18:03:00.000Z",
+          "amount": 320,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-24T18:03:00.000Z",
+          "amount": 160,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-28T18:03:00.000Z",
+          "amount": 260,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-02T18:03:00.000Z",
+          "amount": 225,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-06T18:03:00.000Z",
+          "amount": 290,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [
+        {
+          "type": "beneficiary_added",
+          "timestamp": "2026-12-09T17:18:00.000Z"
+        }
+      ],
+      "id": "L16",
+      "customerId": "CUST-L16",
+      "label": "legit",
+      "scenario": "New device, new beneficiary added 45 min ago, moderate amount",
+      "timestamp": "2026-12-09T18:03:00Z",
+      "amount": 700,
+      "beneficiaryId": "BEN-NEW-L16"
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": false,
+      "ipVpn": true,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "New York",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "history": [
+        {
+          "timestamp": "2026-11-09T23:14:00.000Z",
+          "amount": 180,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-13T23:14:00.000Z",
+          "amount": 240,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-17T23:14:00.000Z",
+          "amount": 210,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-21T23:14:00.000Z",
+          "amount": 320,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-25T23:14:00.000Z",
+          "amount": 160,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-29T23:14:00.000Z",
+          "amount": 260,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-03T23:14:00.000Z",
+          "amount": 225,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-07T23:14:00.000Z",
+          "amount": 290,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-10T09:14:00.000Z",
+          "amount": 120,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "L17",
+      "customerId": "CUST-L17",
+      "label": "legit",
+      "scenario": "Business trip to New York, VPN, larger hotel bill",
+      "timestamp": "2026-12-10T23:14:00Z",
+      "amount": 610
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": false,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-10T09:05:00.000Z",
+          "amount": 1200,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-14T09:05:00.000Z",
+          "amount": 1800,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-18T09:05:00.000Z",
+          "amount": 1500,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-22T09:05:00.000Z",
+          "amount": 2200,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-26T09:05:00.000Z",
+          "amount": 900,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-30T09:05:00.000Z",
+          "amount": 1600,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-04T09:05:00.000Z",
+          "amount": 1400,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-08T09:05:00.000Z",
+          "amount": 2000,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-11T08:10:00.000Z",
+          "amount": 1500,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-11T08:17:00.000Z",
+          "amount": 1500,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-11T08:24:00.000Z",
+          "amount": 1500,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-11T08:31:00.000Z",
+          "amount": 1500,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-11T08:38:00.000Z",
+          "amount": 1500,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-11T08:45:00.000Z",
+          "amount": 1500,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-11T08:51:00.000Z",
+          "amount": 1500,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-11T08:58:00.000Z",
+          "amount": 1500,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "L18",
+      "customerId": "CUST-L18",
+      "label": "legit",
+      "scenario": "Payroll batch: many outbound payments in an hour",
+      "timestamp": "2026-12-11T09:05:00Z",
+      "amount": 2500,
+      "beneficiaryId": "BEN-EMPLOYEE"
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": false,
+      "deviceIsNew": false,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-10T17:52:00.000Z",
+          "amount": 650,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-14T17:52:00.000Z",
+          "amount": 880,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-18T17:52:00.000Z",
+          "amount": 760,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-22T17:52:00.000Z",
+          "amount": 1020,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-26T17:52:00.000Z",
+          "amount": 590,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-30T17:52:00.000Z",
+          "amount": 830,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-04T17:52:00.000Z",
+          "amount": 720,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-08T17:52:00.000Z",
+          "amount": 940,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [],
+      "id": "L19",
+      "customerId": "CUST-L19",
+      "label": "legit",
+      "scenario": "Market trader restocking after a day of customer transfers",
+      "timestamp": "2026-12-11T17:52:00Z",
+      "amount": 5000,
+      "beneficiaryId": "BEN-WHOLESALER",
+      "accountActivity": {
+        "distinctInboundSenders24h": 9,
+        "inboundCount24h": 13,
+        "inboundAmount24h": 7000,
+        "minutesSinceLastInbound": 30
+      }
+    },
+    {
+      "currency": "USD",
+      "channel": "online",
+      "status": "approved",
+      "beneficiaryIsNew": true,
+      "deviceIsNew": true,
+      "ipVpn": false,
+      "ipTor": false,
+      "ipProxy": false,
+      "ipDatacenter": false,
+      "city": "Lagos",
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "history": [
+        {
+          "timestamp": "2026-11-11T11:27:00.000Z",
+          "amount": 420,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-15T11:27:00.000Z",
+          "amount": 560,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-19T11:27:00.000Z",
+          "amount": 500,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-23T11:27:00.000Z",
+          "amount": 640,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-11-27T11:27:00.000Z",
+          "amount": 390,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-01T11:27:00.000Z",
+          "amount": 540,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-05T11:27:00.000Z",
+          "amount": 470,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        },
+        {
+          "timestamp": "2026-12-09T11:27:00.000Z",
+          "amount": 600,
+          "status": "approved",
+          "city": "Lagos",
+          "lat": 6.5244,
+          "lon": 3.3792
+        }
+      ],
+      "events": [
+        {
+          "type": "password_reset",
+          "timestamp": "2026-12-12T08:27:00.000Z"
+        },
+        {
+          "type": "beneficiary_added",
+          "timestamp": "2026-12-12T11:07:00.000Z"
+        }
+      ],
+      "id": "L20",
+      "customerId": "CUST-L20",
+      "label": "legit",
+      "scenario": "House deposit: forgot password, new solicitor beneficiary, new device (false-positive shape)",
+      "timestamp": "2026-12-12T11:27:00Z",
+      "amount": 4800,
+      "beneficiaryId": "BEN-SOLICITOR"
+    }
+  ]
+}
